@@ -1,0 +1,80 @@
+{
+  "buildFiles": [
+    "D:\\Download\\ChatApp\\node_modules\\@react-native-async-storage\\async-storage\\android\\build\\generated\\source\\codegen\\jni\\CMakeLists.txt",
+    "D:\\Download\\ChatApp\\node_modules\\react-native-image-picker\\android\\build\\generated\\source\\codegen\\jni\\CMakeLists.txt",
+    "D:\\Download\\ChatApp\\node_modules\\react-native-safe-area-context\\android\\src\\main\\jni\\CMakeLists.txt",
+    "D:\\Download\\ChatApp\\node_modules\\react-native-screens\\android\\src\\main\\jni\\CMakeLists.txt",
+    "D:\\Download\\ChatApp\\node_modules\\react-native\\ReactAndroid\\cmake-utils\\default-app-setup\\CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "C:\\Users\\kuntul\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+      "-C",
+      "D:\\Download\\ChatApp\\android\\app\\.cxx\\Debug\\3n581693\\x86",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "C:\\Users\\kuntul\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+    "-C",
+    "D:\\Download\\ChatApp\\android\\app\\.cxx\\Debug\\3n581693\\x86",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "appmodules::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "x86",
+      "artifactName": "appmodules",
+      "output": "D:\\Download\\ChatApp\\android\\app\\build\\intermediates\\cxx\\Debug\\3n581693\\obj\\x86\\libappmodules.so",
+      "runtimeFiles": [
+        "D:\\Download\\ChatApp\\android\\app\\build\\intermediates\\cxx\\Debug\\3n581693\\obj\\x86\\libreact_codegen_safeareacontext.so",
+        "D:\\Download\\ChatApp\\android\\app\\build\\intermediates\\cxx\\Debug\\3n581693\\obj\\x86\\libreact_codegen_rnscreens.so",
+        "C:\\Users\\kuntul\\.gradle\\caches\\9.0.0\\transforms\\cbdb5ebe68f88c6ca5f241edc07a1207\\transformed\\fbjni-0.7.0\\prefab\\modules\\fbjni\\libs\\android.x86\\libfbjni.so",
+        "C:\\Users\\kuntul\\.gradle\\caches\\9.0.0\\transforms\\2137064125700dabc04fa68fe49f530f\\transformed\\react-android-0.83.0-debug\\prefab\\modules\\jsi\\libs\\android.x86\\libjsi.so",
+        "C:\\Users\\kuntul\\.gradle\\caches\\9.0.0\\transforms\\2137064125700dabc04fa68fe49f530f\\transformed\\react-android-0.83.0-debug\\prefab\\modules\\reactnative\\libs\\android.x86\\libreactnative.so"
+      ]
+    },
+    "react_codegen_RNImagePickerSpec::@f66ee9a2efecfb28bee4": {
+      "toolchain": "toolchain",
+      "abi": "x86",
+      "artifactName": "react_codegen_RNImagePickerSpec"
+    },
+    "react_codegen_rnasyncstorage::@1596841e19ec5b9eeffe": {
+      "toolchain": "toolchain",
+      "abi": "x86",
+      "artifactName": "react_codegen_rnasyncstorage"
+    },
+    "react_codegen_rnscreens::@25bcbd507e98d3a854ad": {
+      "toolchain": "toolchain",
+      "abi": "x86",
+      "artifactName": "react_codegen_rnscreens",
+      "output": "D:\\Download\\ChatApp\\android\\app\\build\\intermediates\\cxx\\Debug\\3n581693\\obj\\x86\\libreact_codegen_rnscreens.so",
+      "runtimeFiles": [
+        "C:\\Users\\kuntul\\.gradle\\caches\\9.0.0\\transforms\\2137064125700dabc04fa68fe49f530f\\transformed\\react-android-0.83.0-debug\\prefab\\modules\\reactnative\\libs\\android.x86\\libreactnative.so",
+        "C:\\Users\\kuntul\\.gradle\\caches\\9.0.0\\transforms\\2137064125700dabc04fa68fe49f530f\\transformed\\react-android-0.83.0-debug\\prefab\\modules\\jsi\\libs\\android.x86\\libjsi.so",
+        "C:\\Users\\kuntul\\.gradle\\caches\\9.0.0\\transforms\\cbdb5ebe68f88c6ca5f241edc07a1207\\transformed\\fbjni-0.7.0\\prefab\\modules\\fbjni\\libs\\android.x86\\libfbjni.so"
+      ]
+    },
+    "react_codegen_safeareacontext::@7984cd80db47aa7b952a": {
+      "toolchain": "toolchain",
+      "abi": "x86",
+      "artifactName": "react_codegen_safeareacontext",
+      "output": "D:\\Download\\ChatApp\\android\\app\\build\\intermediates\\cxx\\Debug\\3n581693\\obj\\x86\\libreact_codegen_safeareacontext.so",
+      "runtimeFiles": [
+        "C:\\Users\\kuntul\\.gradle\\caches\\9.0.0\\transforms\\cbdb5ebe68f88c6ca5f241edc07a1207\\transformed\\fbjni-0.7.0\\prefab\\modules\\fbjni\\libs\\android.x86\\libfbjni.so",
+        "C:\\Users\\kuntul\\.gradle\\caches\\9.0.0\\transforms\\2137064125700dabc04fa68fe49f530f\\transformed\\react-android-0.83.0-debug\\prefab\\modules\\jsi\\libs\\android.x86\\libjsi.so",
+        "C:\\Users\\kuntul\\.gradle\\caches\\9.0.0\\transforms\\2137064125700dabc04fa68fe49f530f\\transformed\\react-android-0.83.0-debug\\prefab\\modules\\reactnative\\libs\\android.x86\\libreactnative.so"
+      ]
+    }
+  },
+  "toolchains": {
+    "toolchain": {
+      "cCompilerExecutable": "C:\\Users\\kuntul\\AppData\\Local\\Android\\Sdk\\ndk\\27.1.12297006\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang.exe",
+      "cppCompilerExecutable": "C:\\Users\\kuntul\\AppData\\Local\\Android\\Sdk\\ndk\\27.1.12297006\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe"
+    }
+  },
+  "cFileExtensions": [],
+  "cppFileExtensions": [
+    "cpp"
+  ]
+}

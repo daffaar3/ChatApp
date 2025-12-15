@@ -1,0 +1,9 @@
+{
+  "enabled": true,
+  "prefabPath": "C:\\Users\\kuntul\\.gradle\\caches\\modules-2\\files-2.1\\com.google.prefab\\cli\\2.1.0\\aa32fec809c44fa531f01dcfb739b5b3304d3050\\cli-2.1.0-all.jar",
+  "packages": [
+    "C:\\Users\\kuntul\\.gradle\\caches\\9.0.0\\transforms\\2137064125700dabc04fa68fe49f530f\\transformed\\react-android-0.83.0-debug\\prefab",
+    "C:\\Users\\kuntul\\.gradle\\caches\\9.0.0\\transforms\\e2a65b68f7e0200d7012676f338f38b6\\transformed\\hermes-android-0.14.0-debug\\prefab",
+    "C:\\Users\\kuntul\\.gradle\\caches\\9.0.0\\transforms\\cbdb5ebe68f88c6ca5f241edc07a1207\\transformed\\fbjni-0.7.0\\prefab"
+  ]
+}
